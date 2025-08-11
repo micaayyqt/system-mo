@@ -1,0 +1,6 @@
+{
+    "require": {
+        "twilio/sdk": "^8.7",
+        "vonage/client": "^4.2"
+    }
+}
